@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<!-- saved from url=(0078)file:///C:/Users/Veljko/Desktop/VeljkoStranicaWeb/VeljkoMladenStranicaWeb.html -->
+<html lang="sr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<title>Rezervacija</title>
+<style>
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 40px;
+    background: linear-gradient(135deg, #f0f0f0, #e6e6e6);
+}
+
+.forma {
+    background: #ffffff;
+    padding: 35px 40px;
+    width: 500px;
+    margin: auto;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    border: 1px solid #d8d8d8;
+    animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 26px;
+    color: #3a3a3a;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    color: #333;
+    margin-top: 12px;
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #cfcfcf;
+    background: #fafafa;
+    transition: all 0.25s ease;
+    font-size: 15px;
+}
+
+input:focus, select:focus {
+    border-color: #c9a646;
+    box-shadow: 0 0 8px rgba(201,166,70,0.35);
+    outline: none;
+    background: #ffffff;
+}
+
+.submit-btn {
+    background: #c9a646;
+    color: white;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 10px;
+    padding: 14px;
+    margin-top: 25px;
+    width: 100%;
+    transition: 0.3s;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.submit-btn:hover {
+    background: #b08e36;
+    box-shadow: 0 4px 12px rgba(201,166,70,0.45);
+}
+
+/* ======== Okrugli stolovi (elegant style) ======== */
+
+.stolovi {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+}
+
+.stol {
+    width: 75px;
+    height: 75px;
+    background: #f3f3f3;
+    border-radius: 50%;
+    border: 2px solid #d1d1d1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-weight: 600;
+    color: #444;
+    transition: 0.25s ease;
+    font-size: 17px;
+}
+
+input[type="checkbox"] {
+    display: none;
+}
+
+input[type="checkbox"]:checked + label.stol {
+    background: #c9a646;
+    border-color: #a98632;
+    color: white;
+    transform: scale(1.12);
+    box-shadow: 0 0 12px rgba(201,166,70,0.5);
+}
+
+
+.stol:hover {
+    transform: scale(1.08);
+    border-color: #b89a3c;
+}
+
+
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+<script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/sr.js"></script>
+
+</head>
+
+<body>
+
+<div class="forma">
+    <h2>Rezervacija Stola</h2>
+
+    <form action="file:///C:/Users/Veljko/Desktop/VeljkoStranicaWeb/hvala.html">
+        
+        <label for="ime">Ime</label>
+        <input type="text" id="ime" name="ime" required="" style="
+    width: 470px;
+    margin-bottom: 20px;
+    margin-top: 10px;
+">
+
+        <label for="prezime">Prezime</label>
+        <input type="text" id="prezime" name="prezime" required="" style="
+    width: 470px;
+    margin-bottom: 20px;
+">
+
+        <label for="broj">Broj osoba</label>
+        <select id="broj" name="broj" required="" style="
+    margin-top: 10px;
+    margin-bottom: 20px;
+">
+            <option value="1">1 osoba</option>
+            <option value="2">2 osobe</option>
+            <option value="3">3 osobe</option>
+            <option value="4">4 osobe</option>
+            <option value="5">5 osoba</option>
+            <option value="6">6 osoba</option>
+            <option value="7">7 osoba</option>
+            <option value="8">8 osoba</option>
+        </select>
+
+        <label>Izaberite Sto</label>
+        <div class="stolovi" style="
+    margin-top: 30px;
+">
+            <input type="checkbox" id="s1" name="sto" value="Sto 1">
+            <label for="s1" class="stol">1</label>
+
+            <input type="checkbox" id="s2" name="sto" value="Sto 2">
+            <label for="s2" class="stol">2</label>
+
+            <input type="checkbox" id="s3" name="sto" value="Sto 3">
+            <label for="s3" class="stol">3</label>
+
+            <input type="checkbox" id="s4" name="sto" value="Sto 4">
+            <label for="s4" class="stol">4</label>
+
+            <input type="checkbox" id="s5" name="sto" value="Sto 5">
+            <label for="s5" class="stol">5</label>
+
+            <input type="checkbox" id="s6" name="sto" value="Sto 6">
+            <label for="s6" class="stol">6</label>
+
+            <input type="checkbox" id="s7" name="sto" value="Sto 7">
+            <label for="s7" class="stol">7</label>
+
+            <input type="checkbox" id="s8" name="sto" value="Sto 8">
+            <label for="s8" class="stol">8</label>
+
+            <input type="checkbox" id="s9" name="sto" value="Sto 9">
+            <label for="s9" class="stol">9</label>
+
+            <input type="checkbox" id="s10" name="sto" value="Sto 10">
+            <label for="s10" class="stol">10</label>
+
+            <input type="checkbox" id="s11" name="sto" value="Sto 11">
+            <label for="s11" class="stol">11</label>
+
+            <input type="checkbox" id="s12" name="sto" value="Sto 12">
+            <label for="s12" class="stol">12</label>
+
+            <input type="checkbox" id="s13" name="sto" value="Sto 13">
+            <label for="s13" class="stol">13</label>
+
+            <input type="checkbox" id="s14" name="sto" value="Sto 14">
+            <label for="s14" class="stol">14</label>
+
+            <input type="checkbox" id="s15" name="sto" value="Sto 15">
+            <label for="s15" class="stol">15</label>
+        </div>
+
+
+        
+<label for="datum">Datum</label>
+<input type="text" id="datum" name="datum" required
+       style="width: 470px; margin-top: 10px; margin-bottom: 20px;"
+       placeholder="dd.mm.gggg">
+
+
+        <label for="vrijeme">Vrijeme</label>
+        <label for="vrijeme">Vrijeme</label>
+<input type="time" id="vrijeme" name="vrijeme" required style="
+    width: 470px;
+    margin-bottom: 20px;
+    margin-top: 10px;
+">
+
+<input type="button" class="submit-btn" value="Rezerviši" onclick="alert(&#39;Uspješno rezervisano&#39;); window.location=&#39;alertstranica.html&#39;;" style="
+    margin-top: 100px;
+">
+    </form>
+</div>
+
+<script>
+    flatpickr("#datum", {
+        dateFormat: "d.m.Y",  // dd.mm.gggg
+        locale: "sr",         // srpski – latinica
+    });
+</script>
+
+
+</body></html>
